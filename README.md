@@ -4,7 +4,7 @@
 
 **Privacy-minded developer building tools for communication, coordination, and the open web.**
 
-[Telegram](https://t.me/eurxmr) · [Prysm](https://github.com/xmreur/prysm) · [Website](https://xmreur-resume.vercel.app)
+[Telegram](https://t.me/eurxmr) · [Prysm](https://github.com/xmreur/prysm) · [Website](https://xmreur.vercel.app)
 
 </div>
 
@@ -113,7 +113,7 @@ System programming · GitHub · P2P systems
 Want to discuss privacy, security, or open-source work?
 
 - Telegram: [@eurxmr](https://t.me/eurxmr)
-- Web: [xmreur-resume.vercel.app](https://xmreur-resume.vercel.app)
+- Web: [xmreur-resume.vercel.app](https://xmreur.vercel.app)
 - Email: [xmreur@gmail.com](mailto:xmreur@gmail.com)
 
 <div align="center">
