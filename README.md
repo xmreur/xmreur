@@ -21,6 +21,9 @@ Most of my work sits somewhere between:
 - full-stack products with simple, fast UX
 - self-hosted and open-source software
 
+## 2026 Wrapped 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=xmreur&theme=0)](https://git-wrapped.com/profiles/xmreur)
+
 ## Selected work
 
 ### [Prysm](https://github.com/xmreur/prysm)
